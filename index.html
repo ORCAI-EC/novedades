@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novedades</title>
+<meta name="theme-color" content="#0b2545">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Novedades">
+<script>
+  var APP = "https://claude.ai/artifact/CJ74BU1h6q5rTGw3wf4A4W";
+  var desdeIcono = /[?&]app=1/.test(location.search) || window.navigator.standalone === true ||
+    (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  if (desdeIcono) location.replace(APP);
+</script>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b2545;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  main{max-width:460px;width:100%;text-align:center}
+  img{width:120px;height:120px;border-radius:26px;box-shadow:0 8px 24px #0006}
+  h1{font-size:30px;line-height:1.15;margin:18px 0 6px}
+  p{color:#b9c7da;margin:0 0 20px}
+  a.btn{display:block;background:#e0701e;color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:16px;border-radius:14px}
+  .pasos{background:#ffffff14;border-radius:16px;padding:18px 20px;text-align:left;margin-top:22px}
+  .pasos h2{font-size:18px;margin:0 0 8px}
+  .pasos ol{margin:0 0 12px;padding-left:22px}
+  .pasos li{margin-bottom:4px}
+  .pasos ol:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512.png" alt="Ícono de la app de novedades">
+  <h1>Novedades de limpieza</h1>
+  <p>ORCAI · Control, automatización e instrumentación</p>
+  <a class="btn" href="https://claude.ai/artifact/CJ74BU1h6q5rTGw3wf4A4W">Abrir la app</a>
+  <div class="pasos">
+    <h2>Agrega el ícono a tu pantalla</h2>
+    <b>Android (Chrome)</b>
+    <ol><li>Toca el menú <b>⋮</b> arriba a la derecha.</li><li>Toca <b>"Agregar a pantalla principal"</b> o <b>"Instalar"</b>.</li></ol>
+    <b>iPhone (Safari o Chrome)</b>
+    <ol><li>Toca <b>Compartir</b> (cuadrado con flecha).</li><li>Toca <b>"Añadir a pantalla de inicio"</b>.</li></ol>
+  </div>
+</main>
+</body>
+</html>
